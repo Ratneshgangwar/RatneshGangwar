@@ -51,7 +51,6 @@ I'm a Computer Science Engineering student and Full Stack Software Developer pas
 
 ### ⚡ A Little More About Me
 
-```javascript
 const ratnesh = {
     name: "Ratnesh Gangwar",
     role: "Full Stack Software Developer",
@@ -88,7 +87,7 @@ const ratnesh = {
 
     motto: "Learn. Build. Improve. Repeat."
 };
-```
+
 
 ---
 
