@@ -1,234 +1,398 @@
-# Hi 👋, I'm Ratnesh Gangwar
 
-### Full Stack Developer | Frontend-Focused Developer | MERN Stack Enthusiast
+<!-- ==================== HEADER ==================== -->
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=5C56E1&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Frontend+Focused+Developer;React+%7C+JavaScript+Developer;Java+%7C+DSA+Enthusiast;Building+Real-World+Projects" alt="Typing SVG" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:7C3AED&height=220&section=header&text=Ratnesh%20Gangwar&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Software%20Developer&descAlignY=58&descSize=20" width="100%" />
+
+<a href="https://github.com/Ratneshgangwar">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Full+Stack+Software+Developer;MERN+Stack+Developer;React.js+%7C+Node.js+%7C+MongoDB;Java+%7C+Data+Structures+%26+Algorithms;Building+Real-World+Applications" alt="Typing SVG" />
+</a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=ratneshgangwar&label=PROFILE+VIEWS&color=6366F1&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/Ratneshgangwar?style=for-the-badge&logo=github&color=6366F1&label=FOLLOWERS" alt="Followers"/>
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-22C55E?style=for-the-badge" alt="Open to Work"/>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ratneshgangwar&label=Profile%20Views&color=5C56E1&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/ratneshgangwar?label=Followers&style=social" alt="GitHub Followers" />
-</p>
+<a href="https://personal-portfolio-wheat-gamma-12.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/ratnesh-gangwar-23575a2a4/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/u/ratnesh_2023/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+<a href="mailto:gangwarratnesh124@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-<p align="center">
-  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85" alt="Developer working on a computer" width="100%" />
-</p>
+</div>
 
-## 🚀 About Me
+---
 
-- 🎓 Computer Science Engineering student at Sharda University.
-- 💻 Full Stack Developer with a strong focus on frontend development.
-- ⚛️ Experienced in building interactive web interfaces using React.js and JavaScript.
-- 🔧 Working with Node.js, Express.js, REST APIs, and MongoDB.
-- 🏥 Building real-world applications, including a clinic management platform.
-- 📚 Developing a library seat allocation and management system.
-- 🧩 Practicing Data Structures and Algorithms using Java.
-- 🤝 Interested in open-source projects and collaborating with developers.
-- 🎯 Looking for opportunities to grow as a Software Developer.
+<!-- ==================== ABOUT ME ==================== -->
+
+## 👨‍💻 About Me
+
+I'm a Computer Science Engineering student and Full Stack Software Developer passionate about building scalable, responsive, and user-friendly applications that solve real-world problems.
+
+- 🎓 Pursuing B.Tech in Computer Science & Engineering at **Sharda University**.
+- 💻 Building full-stack applications using the **MERN Stack**.
+- ⚛️ Developing responsive and interactive interfaces with **React.js**.
+- ⚙️ Working with RESTful APIs, authentication, authorization, and database-driven applications.
+- 🏥 Developing a real-world clinic management platform.
+- 📚 Building a library management system supporting 250+ seats.
+- 🧠 Strengthening problem-solving skills through Java and DSA.
+- 🌱 Exploring scalable backend architecture and modern software development practices.
+- 🤝 Open to internships, full-time opportunities, and developer collaborations.
 - 📍 Greater Noida, India.
-- 📫 Email: **gangwarratnesh124@gmail.com**
+
+### ⚡ A Little More About Me
+
+```javascript
+const ratnesh = {
+    name: "Ratnesh Gangwar",
+    role: "Full Stack Software Developer",
+    location: "Greater Noida, India",
+
+    education: {
+        degree: "B.Tech in Computer Science",
+        university: "Sharda University",
+        cgpa: 8.1
+    },
+
+    languages: ["Java", "JavaScript", "C"],
+
+    frontend: [
+        "React.js",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Bootstrap"
+    ],
+
+    backend: ["Node.js", "Express.js", "REST APIs"],
+
+    databases: ["MongoDB", "MySQL", "Firebase"],
+
+    interests: [
+        "Full Stack Development",
+        "Backend Development",
+        "Data Structures & Algorithms",
+        "Software Engineering"
+    ],
+
+    availableForWork: true,
+
+    motto: "Learn. Build. Improve. Repeat."
+};
+```
 
 ---
 
-## 💼 Featured Projects
+<!-- ==================== TECH STACK ==================== -->
 
-### 🦷 1. Roots Dental & Cosmetic Clinic — Clinic Management System
+## 🛠️ Technical Skills
 
-<p align="center">
-  <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=85" alt="Modern dental clinic" width="100%" />
-</p>
-
-A full-stack clinic management platform designed to improve patient services, appointment scheduling, and clinic administration.
-
-**Key Features**
-
-- **Doctor Dashboard:** View and manage appointments with dedicated Today, Upcoming, Past, and All filters.
-- **Patient Dashboard:** Access appointment information and manage upcoming visits.
-- **Appointment Management:** Support appointment scheduling, cancellation, and rescheduling workflows.
-- **Authentication:** Login flows and OTP-based verification.
-- **Patient Management:** View patient-related information and appointment details.
-- **Prescription Uploads:** Upload and manage prescription images.
-- **Admin Dashboard:** Manage patient-related information and review submitted contact queries.
-- **Communication:** SMS verification integration and clinic contact options.
-- **Responsive UI:** Designed for desktop and mobile users.
-- **Deployment:** React/Vite frontend, Node.js backend, and MongoDB database.
-
-**Tech Stack**
-
-`React.js` `JavaScript` `Node.js` `Express.js` `MongoDB` `REST APIs` `JWT` `CSS`
-
-🔗 **[View Clinic Management System on GitHub](https://github.com/Ratneshgangwar/Clinic-management-system)**
-
-🌐 **[Live Website](https://clinic-management-api-lxit.onrender.com)**
-
-> Note: The live URL above is the backend deployment. Replace it with your actual frontend website URL if you want visitors to open the clinic interface directly.
-
----
-
-### 📚 2. Drishti Library Management System
-
-A web-based self-study library management application designed to simplify student registration, seat allocation, and library administration.
-
-**Key Features**
-
-- Student registration, login, and profile management.
-- Seat allocation and deallocation workflows.
-- Admin dashboard for managing library seats and student records.
-- Seat availability and occupancy information.
-- Normal and special seat categories.
-- Administrative controls for managing seat assignments.
-
-**Tech Stack**
-
-`React.js` `JavaScript` `Node.js` `Express.js` `MongoDB` `Mongoose`
-
-🔗 **[View Library Management Project](https://github.com/Ratneshgangwar/new-drishti-library)**
-
----
-
-### 🗳️ 3. Voting Awareness Portal
-
-A web application focused on voter education and helping users understand the voting process.
-
-**Key Features**
-
-- Voter awareness and educational resources.
-- User registration and authentication.
-- Voter eligibility information.
-- Interactive dashboard and awareness features.
-
-**Tech Stack**
-
-`React.js` `JavaScript` `Firebase`
-
-🔗 **[View Voting Awareness Portal](https://github.com/Ratneshgangwar/Voting-Awareness-Portal)**
-
----
-
-### 📝 4. Notes Application
-
-A lightweight web application for creating and managing notes through an interactive interface.
-
-**Key Features**
-
-- Create and remove notes dynamically.
-- Simple and intuitive user interface.
-- Interactive frontend functionality.
-
-**Tech Stack**
-
-`HTML5` `CSS3` `JavaScript`
-
-🔗 **[View Notes Project](https://github.com/Ratneshgangwar/Notes-project)**
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### Frontend Development
-
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML5"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS3"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" width="45" alt="JavaScript"/></a>
-  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="45" alt="React"/></a>
-  <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="45" alt="Next.js"/></a>
-  <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="45" alt="Tailwind CSS"/></a>
-  <a href="https://getbootstrap.com/"><img src="https://skillicons.dev/icons?i=bootstrap" width="45" alt="Bootstrap"/></a>
-</p>
-
-### Backend & Databases
-
-<p align="left">
-  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="45" alt="Node.js"/></a>
-  <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" width="45" alt="Express.js"/></a>
-  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="45" alt="MongoDB"/></a>
-  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="45" alt="MySQL"/></a>
-  <a href="https://firebase.google.com/"><img src="https://skillicons.dev/icons?i=firebase" width="45" alt="Firebase"/></a>
-</p>
+<div align="center">
 
 ### Programming Languages
 
-<p align="left">
-  <a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="45" alt="Java"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=javascript" width="45" alt="JavaScript"/></a>
-  <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" width="45" alt="C"/></a>
+<img src="https://skillicons.dev/icons?i=java,js,c&theme=dark" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,vite&theme=dark" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+
+<p>
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens"/>
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose"/>
+  <img src="https://img.shields.io/badge/Authentication-6366F1?style=flat-square"/>
 </p>
+
+### Databases & Storage
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark" />
+
+### Deployment & Cloud
+
+<img src="https://skillicons.dev/icons?i=vercel,cloudflare&theme=dark" />
+
+<img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white"/>
 
 ### Developer Tools
 
-<p align="left">
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="45" alt="Git"/></a>
-  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/></a>
-  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="45" alt="Visual Studio Code"/></a>
-  <a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" width="45" alt="Postman"/></a>
-  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="45" alt="Docker"/></a>
-  <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="45" alt="Linux"/></a>
-  <a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="45" alt="Figma"/></a>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,figma&theme=dark" />
+
+</div>
+
+---
+
+<!-- ==================== PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
+### 🦷 01. Roots Dental & Cosmetic Clinic
+
+> Full Stack Clinic Management System
+
+<img src="https://img.shields.io/badge/Project-Live-22C55E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Category-Healthcare-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/Architecture-Full_Stack-2563EB?style=flat-square"/>
+
+A full-stack healthcare management platform designed to streamline clinic operations, appointment scheduling, patient management, and communication.
+
+**Key Features**
+
+- Doctor, patient, and administrator dashboards.
+- Appointment booking, cancellation, and rescheduling.
+- Appointment filtering by Today, Upcoming, Past, and All.
+- Secure authentication and OTP-based verification.
+- Patient information and prescription management.
+- Prescription image uploads.
+- SMS verification integration.
+- Responsive interface for mobile and desktop.
+- RESTful backend APIs and MongoDB integration.
+
+**Technology Stack**
+
+<img src="https://skillicons.dev/icons?i=react,vite,js,nodejs,express,mongodb,css&theme=dark" />
+
+<p>
+<a href="https://github.com/Ratneshgangwar/Clinic-management-system">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://clinic-management-api-lxit.onrender.com">
+  <img src="https://img.shields.io/badge/Live_Backend-6366F1?style=for-the-badge&logo=render&logoColor=white"/>
+</a>
 </p>
 
 ---
 
-## 📊 GitHub Statistics
+### 📚 02. Drishti Library Management System
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ratneshgangwar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ratneshgangwar&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" width="49%" />
+> Digital Library & Seat Management Platform
+
+<img src="https://img.shields.io/badge/Project-Live-22C55E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Capacity-250%2B_Seats-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/Category-Management_System-2563EB?style=flat-square"/>
+
+A full-stack library management application designed to digitize student registration, seat allocation, and administrative operations.
+
+**Key Features**
+
+- Student registration and secure login.
+- Role-based student and administrator access.
+- Interactive seat allocation and deallocation.
+- Management of 250+ library seats.
+- Seat availability and occupancy tracking.
+- Normal and special seat categories.
+- Student profile and document management.
+- Aadhaar document verification workflow.
+- Seat request approval and rejection.
+- Administrative dashboard with statistics.
+- Notice management and shift-related updates.
+- Cloudflare R2-based file storage.
+
+**Technology Stack**
+
+<img src="https://skillicons.dev/icons?i=react,js,nodejs,express,mongodb,cloudflare&theme=dark" />
+
+<p>
+<a href="https://github.com/Ratneshgangwar/new-drishti-library">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
+</a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ratneshgangwar&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" width="45%" />
+---
+
+### 🗳️ 03. Youth Voting Awareness Portal
+
+> Digital Voter Education Platform
+
+<img src="https://img.shields.io/badge/Category-Civic_Technology-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI-Chatbot_Integration-22C55E?style=flat-square"/>
+
+An interactive web application designed to educate first-time voters and promote awareness of the democratic voting process.
+
+**Key Features**
+
+- Voter education and awareness resources.
+- Firebase-based authentication.
+- Voter eligibility verification.
+- Candidate information modules.
+- AI-powered chatbot for voter guidance.
+- Real-time database integration.
+- Responsive user interface.
+
+**Technology Stack**
+
+<img src="https://skillicons.dev/icons?i=react,js,firebase,css&theme=dark" />
+
+<p>
+<a href="https://github.com/Ratneshgangwar/Voting-Awareness-Portal">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
+</a>
 </p>
+
+---
+
+### 📝 04. Notes Management Application
+
+> Lightweight Productivity Application
+
+<img src="https://img.shields.io/badge/Category-Productivity-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/Functionality-CRUD-22C55E?style=flat-square"/>
+
+A responsive notes management application focused on simplicity, productivity, and an intuitive user experience.
+
+**Key Features**
+
+- Create and manage personal notes.
+- CRUD-based note management.
+- Interactive frontend functionality.
+- Clean and responsive interface.
+- Efficient note organization.
+
+**Technology Stack**
+
+<img src="https://skillicons.dev/icons?i=react,html,css,js&theme=dark" />
+
+<p>
+<a href="https://github.com/Ratneshgangwar/Notes-project">
+  <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+---
+
+<!-- ==================== ACHIEVEMENTS ==================== -->
+
+## 🏆 Achievements & Highlights
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/DSA_Problems-180%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/Hackathons-5%2B-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Coding_Contests-3%2B-22C55E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CGPA-8.1-2563EB?style=for-the-badge"/>
+
+</div>
+
+- 🧩 Solved 180+ Data Structures and Algorithms problems on LeetCode.
+- 🚀 Participated in 5+ hackathons focused on development and problem-solving.
+- 💻 Participated in 3+ coding challenges and programming contests.
+- 📜 Completed Full Stack Web Development Certification — Udemy, 2024.
+- 🌐 Built and deployed real-world full-stack applications.
+
+---
+
+<!-- ==================== EDUCATION ==================== -->
+
+## 🎓 Education
+
+**Sharda University — Greater Noida, India**
+
+- Bachelor of Technology in Computer Science and Engineering.
+- September 2023 – Present.
+- CGPA: **8.1**
+
+---
+
+<!-- ==================== GITHUB STATS ==================== -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ratneshgangwar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Stats"/>
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Ratneshgangwar&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+<br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ratneshgangwar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+
+</div>
+
+---
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ratneshgangwar&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Activity" width="100%" />
-</p>
+<div align="center">
 
-## 🏆 GitHub Trophies
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ratneshgangwar&theme=tokyo-night&hide_border=true&area=true&custom_title=Ratnesh's%20Contribution%20Activity" width="100%" alt="Contribution Graph"/>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ratneshgangwar&theme=tokyonight&no-frame=true&margin-w=10" alt="GitHub Trophies" />
-</p>
+</div>
 
 ---
 
-## 📱 Connect With Me
+## 🧩 LeetCode Statistics
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/ratnesh-gangwar-23575a2a4/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Ratneshgangwar">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://leetcode.com/u/ratnesh_2023/">
-    <img src="https://img.shields.io/badge/LeetCode-Practice-orange?style=for-the-badge&logo=leetcode" alt="LeetCode"/>
-  </a>
-  <a href="mailto:gangwarratnesh124@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
-  </a>
-</p>
+<div align="center">
 
-🌐 **Portfolio:** [Visit My Portfolio](https://personal-portfolio-wheat-gamma-12.vercel.app/)
+<a href="https://leetcode.com/u/ratnesh_2023/">
+  <img src="https://leetcard.jacoblin.cool/ratnesh_2023?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Statistics"/>
+</a>
 
-## 📂 More Repositories
-
-- [Clinic Management System](https://github.com/Ratneshgangwar/Clinic-management-system)
-- [Drishti Library Management System](https://github.com/Ratneshgangwar/new-drishti-library)
-- [Voting Awareness Portal](https://github.com/Ratneshgangwar/Voting-Awareness-Portal)
-- [React.js Projects](https://github.com/Ratneshgangwar/ReactJs)
-- [Java Practice](https://github.com/Ratneshgangwar/Java-Practice)
-- [Notes Application](https://github.com/Ratneshgangwar/Notes-project)
+</div>
 
 ---
 
-<p align="center">
-  <b>💡 Learn. Build. Improve. Repeat.</b>
-  <br/>
-  If you find my work useful, consider giving my repositories a ⭐
-  <br/><br/>
-  <b>Made with ❤️ by Ratnesh Gangwar</b>
-</p>
+<!-- ==================== REPOSITORIES ==================== -->
+
+## 📂 Explore My Repositories
+
+| Repository | Description |
+| :--- | :--- |
+| [🦷 Clinic Management System](https://github.com/Ratneshgangwar/Clinic-management-system) | Full-stack healthcare management platform |
+| [📚 Drishti Library](https://github.com/Ratneshgangwar/new-drishti-library) | Library seat and student management |
+| [🗳️ Voting Awareness Portal](https://github.com/Ratneshgangwar/Voting-Awareness-Portal) | Digital voter education platform |
+| [⚛️ React.js Projects](https://github.com/Ratneshgangwar/ReactJs) | React development and practice |
+| [☕ Java Practice](https://github.com/Ratneshgangwar/Java-Practice) | Java programming and problem-solving |
+| [📝 Notes Application](https://github.com/Ratneshgangwar/Notes-project) | Notes management and productivity |
+
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm open to software development opportunities, internships, collaborations, and interesting projects.
+
+<br/>
+
+<a href="https://personal-portfolio-wheat-gamma-12.vercel.app/">
+  <img src="https://img.shields.io/badge/Visit_My_Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/ratnesh-gangwar-23575a2a4/">
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:gangwarratnesh124@gmail.com">
+  <img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### 💡 Learn. Build. Improve. Repeat.
+
+**Turning ideas into real-world software solutions.**
+
+If you find my projects interesting, consider giving them a ⭐
+
+**Thank you for visiting my profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4338CA,100:7C3AED&height=130&section=footer" width="100%"/>
+
+</div>
